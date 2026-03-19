@@ -4,4 +4,6 @@
  Tools i use: 
   - Figma & VS code
   - Adobe Photoshop, Canva, Da Vinci Resolve
-  - 
+  - Git Bash & Git Hub
+
+
